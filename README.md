@@ -42,6 +42,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [1732-find-the-highest-altitude](https://github.com/nilabhmadhaw/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/nilabhmadhaw/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nilabhmadhaw/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -135,6 +136,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [0287-find-the-duplicate-number](https://github.com/nilabhmadhaw/Leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0344-reverse-string](https://github.com/nilabhmadhaw/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,6 +162,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [0344-reverse-string](https://github.com/nilabhmadhaw/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/nilabhmadhaw/Leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/nilabhmadhaw/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/nilabhmadhaw/Leetcode/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/nilabhmadhaw/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Trie
