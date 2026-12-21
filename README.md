@@ -44,6 +44,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [1929-concatenation-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/nilabhmadhaw/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nilabhmadhaw/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -101,6 +102,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [0442-find-all-duplicates-in-an-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/nilabhmadhaw/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nilabhmadhaw/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -113,6 +115,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [0442-find-all-duplicates-in-an-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,6 +146,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | ------- | ------- |
 | [0169-majority-element](https://github.com/nilabhmadhaw/Leetcode/tree/main/0169-majority-element/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/nilabhmadhaw/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
