@@ -47,6 +47,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nilabhmadhaw/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/nilabhmadhaw/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nilabhmadhaw/Leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -88,6 +89,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [1929-concatenation-of-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/nilabhmadhaw/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/nilabhmadhaw/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/nilabhmadhaw/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +107,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilabhmadhaw/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nilabhmadhaw/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/nilabhmadhaw/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -118,6 +121,7 @@ This repo is part of my learning journey in AI & ML + DSA.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nilabhmadhaw/Leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/nilabhmadhaw/Leetcode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilabhmadhaw/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/nilabhmadhaw/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
